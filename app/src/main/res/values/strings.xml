@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+        <string name="app_name">Classification Cancer Sein</string>
+        <string name="content_desc_image_selected">Image sélectionnée</string>
+        <string name="button_gallery">Galerie</string>
+        <string name="button_camera">Caméra</string>
+        <string name="button_about">À propos</string>
+        <string name="button_settings">Paramètres</string>
+        <string name="text_result">Résultat :</string>
+        <string name="benign">Bénin</string>
+        <string name="malignant">Malin</string>
+        <string name="settings_title">Paramètres</string>
+        <string name="dark_mode">Mode sombre</string>
+        <string name="theme_label">Mode d\'affichage</string>
+        <string name="language_label">Langue</string>
+        <string name="language_fr">Français</string>
+        <string name="language_mg">Malagasy</string>
+        <string name="language_en">Anglais</string>
+
+        <string name="about_title">À propos de l\'application</string>
+        <string name="about_description">Cette application permet la classification des images de cancer du sein grâce à un modèle d\'apprentissage profond.</string>
+        <string name="about_version">Version : 1.0</string>
+        <string name="about_author">Développé par : Mahefa Maximin</string>
+        <string name="about_student">Étudiant en M2 Mathématiques Informatique Appliquée,\nFaculté des Sciences et Technologie,\nUniversité de Toamasina.</string>
+        <string name="about_social">Facebook : Mahefa Maximin\nInstagram : Mahefa Maximin\nLinkedIn : VITASOA Mahefa Maximin</string>
+        <string name="about_phone">Téléphone : 0341646096 / 0328090011</string>
+        <string name="about_explanation">Explication :\n- Bénin : Tumeur non cancéreuse, ne se propage pas.\n- Malin : Tumeur cancéreuse, peut envahir les tissus voisins et se propager.</string>
+</resources>

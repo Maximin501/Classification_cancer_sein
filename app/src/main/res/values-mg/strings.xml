@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Fanavahana Kansera Nono</string>
+    <string name="content_desc_image_selected">Sary voafantina</string>
+    <string name="button_gallery">Galery</string>
+    <string name="button_camera">Fakan-tsary</string>
+    <string name="button_about">Momba</string>
+    <string name="button_settings">Toe-javatra</string>
+    <string name="text_result">Vokatra :</string>
+
+    <string name="settings_title">Toe-javatra</string>
+    <string name="dark_mode">Mode maizina</string>
+    <string name="theme_label">Mode Fijery</string>
+    <string name="language_label">Fiteny</string>
+    <string name="language_fr">Frantsay</string>
+    <string name="language_mg">Malagasy</string>
+    <string name="language_en">Anglisy</string>
+
+    <!-- Résultats classification -->
+    <string name="benign">Kansera tsy mihanaka</string>
+    <string name="malignant">Kansera mihanaka</string>
+
+    <string name="about_title">Momba ny rindranasa</string>
+    <string name="about_description">Ity rindranasa ity dia ahafahana manavaka sary kansera nono amin\'ny alalan\'ny modèle fianarana lalina.</string>
+    <string name="about_version">Dika : 1.0</string>
+    <string name="about_author">Namboarin\'i : Mahefa Maximin</string>
+    <string name="about_student">Mpianatra M2 Matematika sy Informatika Ampiharina,\nFakulté des Sciences et Technologie,\nOniversiten\'i Toamasina.</string>
+    <string name="about_social">Facebook: Mahefa Maximin\nInstagram: Mahefa Maximin\nLinkedIn: VITASOA Mahefa Maximin</string>
+    <string name="about_phone">Telefaonina: 0341646096 / 0328090011</string>
+    <string name="about_explanation">Fanazavana:\n- Benign: Kansera tsy mihanaka.\n- Malignant: Kansera mihanaka sy mahafaty.</string>
+</resources>
